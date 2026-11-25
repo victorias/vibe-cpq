@@ -1,0 +1,13 @@
+{
+  "name": "vibe-cpq",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One-screen CPQ demo built on the Turnstile public API",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "TURNSTILE_MOCK=1 node server.js",
+    "test": "node --test test/*.test.js"
+  }
+}

@@ -1,0 +1,4 @@
+[
+  { "productId": "00000000-0000-4000-8000-000000000001", "unitPriceMinorUnits": 120000, "unitLabel": "seat" },
+  { "productId": "00000000-0000-4000-8000-000000000002", "unitPriceMinorUnits": 500000, "unitLabel": "plan" }
+]
