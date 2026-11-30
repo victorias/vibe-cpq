@@ -50,7 +50,7 @@ No npm dependencies. Node 18 or later.
 | --- | --- | --- |
 | `TURNSTILE_API_KEY` | yes | Scopes: `product:read`, `quote:read`, `quote:write`, `units:read`. Add `units:write` only if the quantity unit doesn't exist yet. |
 | `TURNSTILE_DEMO_CUSTOMER_ID` | yes | Every quote is created for this customer. Use a dedicated demo customer in a demo org, never a real one. |
-| `TURNSTILE_API_BASE_URL` | no | Default `https://api.turnstile.com/api/public-api`. |
+| `TURNSTILE_API_BASE_URL` | no | Default `https://app.turnstile.ai/api/public-api`. The docs' `api.turnstile.com` host fails its TLS handshake as of 2026-11-30. `GET /api/health?probe=1` checks which hosts answer. |
 | `TURNSTILE_API_VERSION` | no | Default `2025-12-15`. |
 | `PRICEBOOK_JSON` | recommended | JSON array of `{ productId, unitPriceMinorUnits, unitLabel }`. Only these products are shown, in this order. Without it the whole catalog is shown at $0 and prices are typed in. A `pricebook.json` file works too. See `pricebook.example.json`. |
 | `DEMO_ACCESS_CODE` | recommended on public URLs | When set, the page asks for this code before creating a quote. |
